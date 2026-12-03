@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { education, experience, profile, projects, skillGroups } from "@/data/site";
 
@@ -11,9 +12,9 @@ export default function CvPage() {
   return (
     <main className="cv-page min-h-svh bg-bg px-4 py-10 text-[#1c1b19] md:py-16">
       <div className="no-print mx-auto mb-6 max-w-[760px]">
-        <a href="/" className="text-[12px] uppercase tracking-[0.16em] text-muted hover:text-ink">
+        <Link href="/" className="text-[12px] uppercase tracking-[0.16em] text-muted hover:text-ink">
           Back to portfolio
-        </a>
+        </Link>
       </div>
 
       <article className="cv-sheet mx-auto max-w-[760px] bg-[#f6f4ef] px-7 py-10 md:px-14 md:py-14">

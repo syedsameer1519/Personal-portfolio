@@ -1,6 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import Link from "next/link";
 import { Download, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { nav, profile } from "@/data/site";
@@ -58,13 +59,13 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <a
+          <Link
             href="/cv"
             className="hidden items-center gap-2 border border-line px-3.5 py-2 text-[11px] uppercase tracking-[0.16em] text-ink transition-colors hover:border-ink hover:bg-ink hover:text-bg sm:inline-flex"
           >
             <Download className="size-3.5" strokeWidth={1.5} />
             View CV
-          </a>
+          </Link>
           <button
             type="button"
             className="inline-flex size-10 items-center justify-center border border-line text-ink lg:hidden"
@@ -113,14 +114,14 @@ export function Header() {
                   </motion.li>
                 ))}
               </ul>
-              <a
+              <Link
                 href="/cv"
                 onClick={() => setOpen(false)}
                 className="inline-flex w-fit items-center gap-2 border border-ink px-4 py-3 text-[11px] uppercase tracking-[0.16em]"
               >
                 <Download className="size-3.5" strokeWidth={1.5} />
                 View CV
-              </a>
+              </Link>
             </Shell>
           </motion.nav>
         ) : null}

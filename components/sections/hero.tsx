@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Download } from "lucide-react";
 import { hero, profile } from "@/data/site";
 import { Shell } from "@/components/shell";
@@ -18,13 +19,13 @@ export function Hero() {
             {hero.intro}
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-3">
-            <a
+            <Link
               href="/cv"
               className="inline-flex items-center gap-2 rounded-md bg-accent px-5 py-3 text-[12px] font-semibold uppercase tracking-[0.12em] text-white transition-colors hover:bg-ink"
             >
               <Download className="size-4" strokeWidth={1.8} />
               View CV
-            </a>
+            </Link>
             <a
               href="#projects"
               className="inline-flex items-center gap-2 rounded-md border border-line px-5 py-3 text-[12px] font-semibold uppercase tracking-[0.12em] text-ink transition-colors hover:border-accent hover:text-accent"
