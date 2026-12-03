@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { education, experience, profile, projects, skillGroups } from "@/data/site";
-import { PrintButton } from "@/components/print-button";
 
 export const metadata: Metadata = {
   title: "CV",
@@ -11,19 +10,10 @@ export const metadata: Metadata = {
 export default function CvPage() {
   return (
     <main className="cv-page min-h-svh bg-bg px-4 py-10 text-[#1c1b19] md:py-16">
-      <div className="no-print mx-auto mb-6 flex max-w-[760px] items-center justify-between gap-4">
+      <div className="no-print mx-auto mb-6 max-w-[760px]">
         <a href="/" className="text-[12px] uppercase tracking-[0.16em] text-muted hover:text-ink">
           Back to portfolio
         </a>
-        <div className="flex items-center gap-3">
-          <PrintButton />
-          <a
-            href="/cv.md"
-            className="border border-line px-4 py-2 text-[11px] uppercase tracking-[0.16em] text-ink"
-          >
-            Download Markdown
-          </a>
-        </div>
       </div>
 
       <article className="cv-sheet mx-auto max-w-[760px] bg-[#f6f4ef] px-7 py-10 md:px-14 md:py-14">
